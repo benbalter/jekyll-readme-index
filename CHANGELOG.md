@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.6.0
+
+### New features
+
+- Add an `append_html` option that gives README pages explicit `index.html`
+  permalinks, including READMEs with front matter and custom directory
+  permalinks. It's off by default (#36, #75).
+  Thanks to [@vansh-nagar](https://github.com/vansh-nagar).
+
+### Documentation
+
+- Stop listing `readme_pattern: nil` in the README's defaults. YAML reads `nil`
+  as a string, so pasting that block matched no README (#80, #81).
+  Thanks to [@azmi2409](https://github.com/azmi2409).
+
 ## 0.5.1
 
 Maintenance release: no runtime behavior changes.
